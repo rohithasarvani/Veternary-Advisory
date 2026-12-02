@@ -1,0 +1,82 @@
+{
+  "note": "Configuration values that are NOT in the supplied ICAR/vet tables. They are stored in the database (tables milk_yield_levels and ingestion_levels) so vet experts can review and change them without code changes. Every value below is a PLACEHOLDER pending vet confirmation.",
+  "milk_yield_levels": [
+    {
+      "animal_type": "CATTLE",
+      "level": "LOW",
+      "min_l": 0,
+      "max_l": 5,
+      "concentrate_min_pct": 40,
+      "concentrate_max_pct": 50
+    },
+    {
+      "animal_type": "CATTLE",
+      "level": "MEDIUM",
+      "min_l": 5,
+      "max_l": 10,
+      "concentrate_min_pct": 45,
+      "concentrate_max_pct": 55
+    },
+    {
+      "animal_type": "CATTLE",
+      "level": "HIGH",
+      "min_l": 10,
+      "max_l": null,
+      "concentrate_min_pct": 50,
+      "concentrate_max_pct": 60
+    },
+    {
+      "animal_type": "BUFFALO",
+      "level": "LOW",
+      "min_l": 0,
+      "max_l": 7,
+      "concentrate_min_pct": 40,
+      "concentrate_max_pct": 50
+    },
+    {
+      "animal_type": "BUFFALO",
+      "level": "MEDIUM",
+      "min_l": 7,
+      "max_l": 14,
+      "concentrate_min_pct": 45,
+      "concentrate_max_pct": 55
+    },
+    {
+      "animal_type": "BUFFALO",
+      "level": "HIGH",
+      "min_l": 14,
+      "max_l": null,
+      "concentrate_min_pct": 50,
+      "concentrate_max_pct": 60
+    }
+  ],
+  "ingestion_levels": [
+    {
+      "level": "LOW",
+      "requirement_factor": 1.0,
+      "note": "Placeholder: no vet-supplied multiplier yet, so no adjustment is applied."
+    },
+    {
+      "level": "MEDIUM",
+      "requirement_factor": 1.0,
+      "note": "Placeholder: no vet-supplied multiplier yet, so no adjustment is applied."
+    },
+    {
+      "level": "HIGH",
+      "requirement_factor": 1.0,
+      "note": "Placeholder: no vet-supplied multiplier yet, so no adjustment is applied."
+    }
+  ],
+  "ration_structure": {
+    "min_green_fodder_pct_of_dm": 10,
+    "min_dry_fodder_pct_of_dm": 10,
+    "max_dm_overshoot_factor": 1.1,
+    "min_plan_days": 49,
+    "max_plan_days": 365,
+    "default_feeds_per_day": 2
+  },
+  "yield_estimate": {
+    "note": "Used only for the informational milk-yield popup. Not from the vet tables; placeholder pending vet confirmation.",
+    "dmi_capacity_pct_of_body_weight": 3.0
+  }
+}

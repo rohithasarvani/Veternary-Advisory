@@ -1,0 +1,30 @@
+{
+  "name": "livestock-feed-optimizer-server",
+  "version": "4.0.0",
+  "description": "Livestock Feed Optimizer using supplied ICAR 2024 and vet feed tables",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node src/server.js",
+    "dev": "node --watch src/server.js",
+    "seed": "node src/seed/seed.js",
+    "test:smoke": "node tests/smoke.js"
+  },
+  "dependencies": {
+    "bcrypt": "^5.1.1",
+    "cookie-parser": "^1.4.6",
+    "cors": "^2.8.5",
+    "dotenv": "^16.4.5",
+    "express": "^4.19.2",
+    "express-rate-limit": "^7.2.0",
+    "glpk.js": "^5.0.0",
+    "jsonwebtoken": "^9.0.2",
+    "mysql2": "^3.24.5",
+    "pdfkit": "^0.15.0",
+    "sequelize": "^6.37.3",
+    "swagger-jsdoc": "^6.2.8",
+    "swagger-ui-express": "^5.0.0"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.0"
+  }
+}

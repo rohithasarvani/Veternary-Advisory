@@ -1,0 +1,21 @@
+# MySQL 8.0 for local development (SRS 2.4). Start with:  docker compose up -d
+services:
+  mysql:
+    image: mysql:8.0
+    container_name: feed-optimizer-mysql
+    restart: unless-stopped
+    environment:
+      MYSQL_ROOT_PASSWORD: ${MYSQL_ROOT_PASSWORD:-rootpass}
+      MYSQL_DATABASE: ${DB_NAME:-feed_optimizer}
+      MYSQL_USER: ${DB_USER:-feed}
+      MYSQL_PASSWORD: ${DB_PASSWORD:-feedpass}
+    ports:
+      - "${DB_PORT:-3307}:3306"
+    volumes:
+      - feed_mysql_data:/var/lib/mysql
+      - ./docker/init.sql:/docker-entrypoint-initdb.d/01-init.sql:ro
+
+volumes:
+  feed_mysql_data:
+    name: feed_mysql_data
+
